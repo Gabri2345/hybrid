@@ -10,6 +10,7 @@ public class mensaje {
                 return scn.nextLine();
     }
 
-    public void saludar(String nombre) {
+    public
+    saludar(String nombre) {
     }
 }
