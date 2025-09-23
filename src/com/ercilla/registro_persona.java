@@ -6,3 +6,4 @@ public record registro_persona(String nombre, String apellido) {
         return "%s %s" .formatted(nombre,apellido)
     }
 }
+
